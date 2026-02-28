@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HUŞU - Peygamberimizin Güzel Ahlakı | Hz. Muhammed (s.a.v.)</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Hz. Muhammed'in (s.a.v.) güzel ahlakı, huyları ve yaşamı. Peygamberimizin merhameti, adaleti, sabrı ve tevazuu hakkında huzur verici içerikler.">
+    <meta name="keywords" content="Hz. Muhammed, Peygamberimiz, güzel ahlak, huylar, sünnet, İslam, merhamet, adalet, sabır, tevazu, sevgi">
+    <meta name="author" content="HUŞU">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="HUŞU - Peygamberimizin Güzel Ahlakı">
+    <meta property="og:description" content="Hz. Muhammed'in (s.a.v.) güzel ahlakını ve huylarını keşfedin. Huzur verici, içini ısıtan anlatımlar.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://husu.com">
+    <meta property="og:image" content="https://husu.com/images/og-image.jpg">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="HUŞU - Peygamberimizin Güzel Ahlakı">
+    <meta name="twitter:description" content="Hz. Muhammed'in (s.a.v.) güzel ahlakını ve huylarını keşfedin.">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌙</text></svg>">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<style>
+    html,body{
+        overflow-x: hidden;
+    }
+</style>
+<body>
+    <!-- Yıldız Arka Plan -->
+    <div class="stars-container">
+        <div class="stars"></div>
+        <div class="stars2"></div>
+        <div class="stars3"></div>
+    </div>
+    
+    <!-- Yüzen Partiküller -->
+    <div class="particles-container" id="particles"></div>
+    
+    <!-- Navigasyon -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-moon"></i>
+                </div>
+                <span class="logo-text">HUŞU</span>
+            </a>
+            
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#anasayfa" class="nav-link active">Anasayfa</a></li>
+                <li><a href="#ahlak" class="nav-link">Güzel Ahlak</a></li>
+                <li><a href="#huylar" class="nav-link">Huyları</a></li>
+                <li><a href="#sozler" class="nav-link">Sözleri</a></li>
+                <li><a href="#hikayeler" class="nav-link">Hikayeler</a></li>
+            </ul>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menü">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+    
+    <!-- Hero Bölümü -->
+    <section class="hero" id="anasayfa">
+        <div class="hero-content">
+            <div class="hero-badge fade-in">
+                <i class="fas fa-heart"></i>
+                <span>Selamün Aleyküm</span>
+            </div>
+            
+            <h1 class="hero-title fade-in delay-1">
+                <span class="title-line">Peygamberimizin</span>
+                <span class="title-line accent">Güzel Ahlakı</span>
+            </h1>
+            
+            <p class="hero-subtitle fade-in delay-2">
+                "Sen elbette yüce bir ahlak üzeresin."
+                <span class="verse-ref">- Kalem Suresi, 4. Ayet</span>
+            </p>
+            
+            <div class="hero-buttons fade-in delay-3">
+                <a href="#ahlak" class="btn btn-primary">
+                    <span>Keşfet</span>
+                    <i class="fas fa-arrow-down"></i>
+                </a>
+                <a href="#hikayeler" class="btn btn-secondary">
+                    <i class="fas fa-book-open"></i>
+                    <span>Hikayeler</span>
+                </a>
+            </div>
+            
+            <div class="hero-stats fade-in delay-4">
+                <div class="stat-item">
+                    <span class="stat-number" data-count="63">0</span>
+                    <span class="stat-label">Yaşam Yılı</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="23">0</span>
+                    <span class="stat-label">Peygamberlik Yılı</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="114">0</span>
+                    <span class="stat-label">Sure İndirildi</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="hero-decoration">
+            <div class="crescent-moon">
+                <i class="fas fa-moon"></i>
+            </div>
+            <div class="glow-effect"></div>
+        </div>
+        
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <span>Aşağı Kaydır</span>
+        </div>
+    </section>
+    
+    <!-- Güzel Ahlak Bölümü -->
+    <section class="section ahlak-section" id="ahlak">
+        <div class="section-container">
+            <div class="section-header reveal">
+                <span class="section-badge">Güzel Ahlak</span>
+                <h2 class="section-title">Yüce Karakter</h2>
+                <p class="section-desc">
+                    Peygamber Efendimiz (s.a.v.), Kur'an-ı Kerim'de "yüce bir ahlak üzerinde" olduğu bildirilen 
+                    en mükemmel insan modelidir.
+                </p>
+            </div>
+            
+            <div class="ahlak-grid">
+                <div class="ahlak-card reveal delay-1">
+                    <div class="card-icon">
+                        <i class="fas fa-hand-holding-heart"></i>
+                        <div class="icon-glow"></div>
+                    </div>
+                    <h3>Merhamet ve Şefkat</h3>
+                    <p>
+                        Peygamberimiz, tüm yaratılmışlara karşı sonsuz merhamet ve şefkat sahibiydi. 
+                        Çocuklara olan sevgisi, hayvanlara gösterdiği şefkat ve düşmanlarına bile 
+                        merhametle muamelesi onun en belirgin özelliklerindendir.
+                    </p>
+                    <div class="card-quote">
+                        <i class="fas fa-quote-left"></i>
+                        <span>"Rahmeti bol olanlara Allah da merhamet eder. Siz yeryüzündekilere merhamet edin ki, göktekiler de size merhamet etsin."</span>
+                    </div>
+                </div>
+                
+                <div class="ahlak-card reveal delay-2">
+                    <div class="card-icon">
+                        <i class="fas fa-balance-scale"></i>
+                        <div class="icon-glow"></div>
+                    </div>
+                    <h3>Adalet ve Dürüstlük</h3>
+                    <p>
+                        Dürüstlükte "El-Emin" (Güvenilir) unvanını alan Peygamberimiz, 
+                        her konuda adaletli davrandı. İster dost ister düşman olsun, 
+                        herkese eşit ve adaletli davranırdı.
+                    </p>
+                    <div class="card-quote">
+                        <i class="fas fa-quote-left"></i>
+                        <span>"Sizden birisi bir şey emanet edilince onu yerine getsin. Kimseye ihanet etmesin."</span>
+                    </div>
+                </div>
+                
+                <div class="ahlak-card reveal delay-3">
+                    <div class="card-icon">
+                        <i class="fas fa-praying-hands"></i>
+                        <div class="icon-glow"></div>
+                    </div>
+                    <h3>Tevazu ve Alçak Gönüllülük</h3>
+                    <p>
+                        Dünya sultanlarına bile mektuplarında "Kul" diye hitap eden Peygamberimiz, 
+                        hiçbir zaman kibre kapılmadı. Kendi elbiselerini yamadı, hayvanlarını kendi 
+                        elleriyle sağdı.
+                    </p>
+                    <div class="card-quote">
+                        <i class="fas fa-quote-left"></i>
+                        <span>"Allah, kalbinde zerre miktarı kibir bulunan kimseyi cennetine koymaz."</span>
+                    </div>
+                </div>
+                
+                <div class="ahlak-card reveal delay-1">
+                    <div class="card-icon">
+                        <i class="fas fa-hourglass-half"></i>
+                        <div class="icon-glow"></div>
+                    </div>
+                    <h3>Sabır ve Tevekkül</h3>
+                    <p>
+                        Hayatı boyunca çok zorluklar çeken Peygamberimiz, her zaman sabırlı davrandı. 
+                        Taif'te taşlanırken bile onlara beddua etmek yerine af diledi.
+                    </p>
+                    <div class="card-quote">
+                        <i class="fas fa-quote-left"></i>
+                        <span>"Allah'ım, kavmimi doğru yola ilet. Çünkü onlar bilmiyorlar."</span>
+                    </div>
+                </div>
+                
+                <div class="ahlak-card reveal delay-2">
+                    <div class="card-icon">
+                        <i class="fas fa-smile-beam"></i>
+                        <div class="icon-glow"></div>
+                    </div>
+                    <h3>Nezaket ve Güler Yüz</h3>
+                    <p>
+                        Her zaman güler yüzlü olan Peygamberimiz, insanlara kolaylık göstermeyi 
+                        severdi. Asla somurtkan ve ciddi bir yüzle karşılarına çıkmazdı.
+                    </p>
+                    <div class="card-quote">
+                        <i class="fas fa-quote-left"></i>
+                        <span>"Sizin en hayırlınız, ahlakı en güzel olandır."</span>
+                    </div>
+                </div>
+                
+                <div class="ahlak-card reveal delay-3">
+                    <div class="card-icon">
+                        <i class="fas fa-handshake"></i>
+                        <div class="icon-glow"></div>
+                    </div>
+                    <h3>Cömertlik ve İhsan</h3>
+                    <p>
+                        Veren el, alan elden üstündür buyuran Peygamberimiz, cömertliğiyle meşhurdu. 
+                        Eli açıktı, hiçbir şeyi kendine saklamaz, herkesle paylaşırdı.
+                    </p>
+                    <div class="card-quote">
+                        <i class="fas fa-quote-left"></i>
+                        <span>"Cömertlik, ağaçtan bir kol gibidir; ne kadar çok meyve verirse o kadar çok eğilir."</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Huyları Bölümü -->
+    <section class="section huylar-section" id="huylar">
+        <div class="section-container">
+            <div class="section-header reveal">
+                <span class="section-badge">Huyları</span>
+                <h2 class="section-title">Günlük Hayatında</h2>
+                <p class="section-desc">
+                    Peygamberimizin günlük hayatında sergilediği davranışlar ve alışkanlıklar
+                </p>
+            </div>
+            
+            <div class="huylar-timeline">
+                <div class="timeline-line"></div>
+                
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot">
+                        <i class="fas fa-sun"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <span class="timeline-time">Sabah Vakti</span>
+                        <h3>Sabah Namazı ve Tesbihat</h3>
+                        <p>
+                            Peygamberimiz sabah namazını kıldıktan sonra oturur, Allah'ı tespih ederdi. 
+                            "Sabahleyin Allah'tan bir şey istenirse verilir." buyururdu. Sabah erken 
+                            kalkmayı ve vakit namazlarını cemaatle kılmayı çok severdi.
+                        </p>
+                        <ul class="timeline-list">
+                            <li><i class="fas fa-check"></i> Gece yarısı uyanıp namaz kılma alışkanlığı</li>
+                            <li><i class="fas fa-check"></i> Misvak kullanma adeti</li>
+                            <li><i class="fas fa-check"></i> Sabah duası okuma</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <span class="timeline-time">Yemek Zamanı</span>
+                        <h3>Yemek Adabı ve Şükür</h3>
+                        <p>
+                            Yemekten önce ve sonra ellerini yıkardı. Besmele çekmeden yemek yemezdi. 
+                            Sofrada sağ eliyle yer, karşısındakinden fazla yemezdi. Yemek bitince 
+                            "Elhamdülillah" derdi.
+                        </p>
+                        <ul class="timeline-list">
+                            <li><i class="fas fa-check"></i> Besmele ile başlama</li>
+                            <li><i class="fas fa-check"></i> Karşısındakine ikram etme</li>
+                            <li><i class="fas fa-check"></i> Az ve öz yeme</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <span class="timeline-time">İnsanlarla İlişki</span>
+                        <h3>Hoşgörü ve Selamlaşma</h3>
+                        <p>
+                            Karşılaştığı herkese ilk önce selam verirdi. Ellerini sıkar, yakınlarına 
+                            sarılırdı. Konuşurken yüzüne bakar, dikkatle dinlerdi. Asla kimseyi 
+                            küçümsemez, herkese değer verirdi.
+                        </p>
+                        <ul class="timeline-list">
+                            <li><i class="fas fa-check"></i> İlk selam veren olma</li>
+                            <li><i class="fas fa-check"></i> Karşısındakini dinlerken saygılı olma</li>
+                            <li><i class="fas fa-check"></i> Herkese eşit mesafede durma</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <span class="timeline-time">Ev Hayatı</span>
+                        <h3>Aile İçi Sevgi ve Saygı</h3>
+                        <p>
+                            Ev işlerinde hanımına yardım eder, elbiselerini kendi yamar, 
+                            hayvanlarını kendi sağardı. Çocuklarına çok düşkündü, onlarla 
+                            oyunlar oynar, şakalaşırdı.
+                        </p>
+                        <ul class="timeline-list">
+                            <li><i class="fas fa-check"></i> Hanımına yardım etme</li>
+                            <li><i class="fas fa-check"></i> Çocuklarına zaman ayırma</li>
+                            <li><i class="fas fa-check"></i> Misafir ağırlama</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot">
+                        <i class="fas fa-mosque"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <span class="timeline-time">İbadet Vakti</span>
+                        <h3>Huşu ve Tefekkür</h3>
+                        <p>
+                            Namaz kılarken gözleri yaşarırdı. Kur'an okurken sesi titrerdi. 
+                            Gece namazlarında uzun süre ayakta durur, secdeye uzun uzadıya 
+                            kapanırdı. Her an Allah'ı hatırlardı.
+                        </p>
+                        <ul class="timeline-list">
+                            <li><i class="fas fa-check"></i> Namazda huşu</li>
+                            <li><i class="fas fa-check"></i> Kur'an-ı Kerim tilaveti</li>
+                            <li><i class="fas fa-check"></i> Zikir ve dua</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Sözleri Bölümü -->
+    <section class="section sozler-section" id="sozler">
+        <div class="section-container">
+            <div class="section-header reveal">
+                <span class="section-badge">Hadisler</span>
+                <h2 class="section-title">Kutsal Sözleri</h2>
+                <p class="section-desc">
+                    Peygamberimizin bize miras bıraktığı önemli hadislerden seçmeler
+                </p>
+            </div>
+            
+            <div class="sozler-slider">
+                <div class="sozler-track" id="sozlerTrack">
+                    <div class="soz-card active">
+                        <div class="soz-icon">
+                            <i class="fas fa-quote-right"></i>
+                        </div>
+                        <p class="soz-text">
+                            "Kim bir kötülük yaparsa, kendisine o kötülüğün aynısı yazılır. Kim de 
+                            salih bir amel işlerse - erkek veya kadın - ve o mümin ise, işte onlar 
+                            cennete girerler ve kendilerine orada hesapsız rızık verilir."
+                        </p>
+                        <span class="soz-ref">- Nisa Suresi, 124. Ayet</span>
+                    </div>
+                    
+                    <div class="soz-card">
+                        <div class="soz-icon">
+                            <i class="fas fa-quote-right"></i>
+                        </div>
+                        <p class="soz-text">
+                            "Müminler birbirlerini sevmekte, birbirlerine acımakta ve 
+                            birbirlerini korumakta bir vücudun azaları gibidirler. Bir azanın 
+                            şikayet ettiği şeyi, vücudun diğer azaları da duyar ve o gece 
+                            uykusuz kalırlar."
+                        </p>
+                        <span class="soz-ref">- Hadis-i Şerif</span>
+                    </div>
+                    
+                    <div class="soz-card">
+                        <div class="soz-icon">
+                            <i class="fas fa-quote-right"></i>
+                        </div>
+                        <p class="soz-text">
+                            "Kim bir Müslümanın, dünya sıkıntılarından bir sıkıntıyı giderirse, 
+                            Allah da kıyamet günü onun sıkıntılarından birini giderir. Kim bir 
+                            Müslüman'a kolaylık sağlarsa, Allah da ona dünya ve ahirette kolaylık 
+                            sağlar."
+                        </p>
+                        <span class="soz-ref">- Hadis-i Şerif</span>
+                    </div>
+                    
+                    <div class="soz-card">
+                        <div class="soz-icon">
+                            <i class="fas fa-quote-right"></i>
+                        </div>
+                        <p class="soz-text">
+                            "Güzel ahlak, imanın yarısıdır. Cennete girecek olanların en çok 
+                            sevileni, ahlakı en güzel olandır."
+                        </p>
+                        <span class="soz-ref">- Hadis-i Şerif</span>
+                    </div>
+                    
+                    <div class="soz-card">
+                        <div class="soz-icon">
+                            <i class="fas fa-quote-right"></i>
+                        </div>
+                        <p class="soz-text">
+                            "Kolaylaştırınız, zorlaştırmayınız. Müjdeleyiniz, nefret 
+                            ettirmeyiniz. Birbirinizle anlaşınız, ihtilaf etmeyiniz."
+                        </p>
+                        <span class="soz-ref">- Hadis-i Şerif</span>
+                    </div>
+                </div>
+                
+                <div class="sozler-nav">
+                    <button class="soz-nav-btn" id="prevSoz">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <div class="soz-dots" id="sozDots"></div>
+                    <button class="soz-nav-btn" id="nextSoz">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Hikayeler Bölümü -->
+    <section class="section hikayeler-section" id="hikayeler">
+        <div class="section-container">
+            <div class="section-header reveal">
+                <span class="section-badge">Hikayeler</span>
+                <h2 class="section-title">Hayatından Kesitler</h2>
+                <p class="section-desc">
+                    Peygamberimizin hayatından içimizi ısıtan, bize örnek olacak hikayeler
+                </p>
+            </div>
+            
+            <div class="hikayeler-grid">
+                <article class="hikaye-card reveal">
+                    <div class="hikaye-image">
+                        <div class="hikaye-icon">
+                            <i class="fas fa-child"></i>
+                        </div>
+                        <div class="hikaye-overlay"></div>
+                    </div>
+                    <div class="hikaye-content">
+                        <span class="hikaye-tag">Merhamet</span>
+                        <h3>Sütannenin Özlemi</h3>
+                        <p>
+                            Peygamberimiz henüz küçük bir çocukken, annesi vefat etti. Sütannesi 
+                            Halime Validemiz, onu birkaç yıl sonra Medine'ye gelen bir heyetle 
+                            görmeye gelmişti. Peygamberimizi görünce gözyaşlarına boğuldu. 
+                            Peygamberimiz hemen yerinden kalktı, eteğini serdi ve:
+                        </p>
+                        <blockquote>
+                            "Haydi Halime, istediğin kadar iste! Ben senin oğlunum."
+                        </blockquote>
+                        <p>
+                            diyerek ona saygısını ve sevgisini gösterdi. Bu davranışı, 
+                            Peygamberimizin vefakarlığının en güzel örneklerindendir.
+                        </p>
+                    </div>
+                </article>
+                
+                <article class="hikaye-card reveal">
+                    <div class="hikaye-image">
+                        <div class="hikaye-icon">
+                            <i class="fas fa-heart-broken"></i>
+                        </div>
+                        <div class="hikaye-overlay"></div>
+                    </div>
+                    <div class="hikaye-content">
+                        <span class="hikaye-tag">Affetme</span>
+                        <h3>Taif'teki Dualar</h3>
+                        <p>
+                            Peygamberimiz İslam'ı anlatmak için Taif'e gitmişti. Ancak oradakiler 
+                            onu taşladılar, kanlar içinde kaldı. Melekler gelip dağları çarptırarak 
+                            onları helak etmeyi teklif ettiler. Peygamberimiz şöyle dedi:
+                        </p>
+                        <blockquote>
+                            "Hayır, belki onların soyundan iman edenler çıkar."
+                        </blockquote>
+                        <p>
+                            Bu büyük yüreklilik, düşmanına bile beddua etmeyen bu yüce ahlak, 
+                            dünya tarihinin en etkileyici olaylarından biridir.
+                        </p>
+                    </div>
+                </article>
+                
+                <article class="hikaye-card reveal">
+                    <div class="hikaye-image">
+                        <div class="hikaye-icon">
+                            <i class="fas fa-dove"></i>
+                        </div>
+                        <div class="hikaye-overlay"></div>
+                    </div>
+                    <div class="hikaye-content">
+                        <span class="hikaye-tag">Adalet</span>
+                        <h3>Adaletin Terazisi</h3>
+                        <p>
+                            Peygamberimiz bir gün pazara çıkmıştı. Bir devenin ağzından ipi çekip 
+                            şöyle buyurdu:
+                        </p>
+                        <blockquote>
+                            "Ey insanlar! Doğru tartınız, doğru ölçünüz!"
+                        </blockquote>
+                        <p>
+                            Hatta bir keresinde bir Müslüman, gayrimüslim birine haksızlık ettiğinde 
+                            hemen müdahale ederek hakkını vermesini istedi. Adalet herkes için 
+                            şarttı, din, ırk, renk fark etmeksizin.
+                        </p>
+                    </div>
+                </article>
+                
+                <article class="hikaye-card reveal">
+                    <div class="hikaye-image">
+                        <div class="hikaye-icon">
+                            <i class="fas fa-hands-helping"></i>
+                        </div>
+                        <div class="hikaye-overlay"></div>
+                    </div>
+                    <div class="hikaye-content">
+                        <span class="hikaye-tag">Tevazu</span>
+                        <h3>Birlikte Oturduğu Yaşlı Adam</h3>
+                        <p>
+                            Bir gün Peygamberimiz yolda yürürken yaşlı bir adam gördü. Hemen yanına 
+                            gidip selam verdi ve sohbet etmeye başladı. Yaşlı adam Peygamberimizi 
+                            tanımadı ve "Ben Mekke'nin ileri gelenlerini tanırım, sen kimsin?" diye 
+                            sordu. Peygamberimiz tebessüm ederek:
+                        </p>
+                        <blockquote>
+                            "Ben Muhammed'im."
+                        </blockquote>
+                        <p>
+                            Yaşlı adam şaşırdı, "Ben sana hakaret ettim!" dedi. Peygamberimiz 
+                            güler yüzle "Hayır, ben sıradan bir kulüm, kulum dedin." diyerek 
+                            alçak gönüllülüğünü gösterdi.
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+    
+    <!-- CTA Bölümü -->
+    <section class="cta-section">
+        <div class="cta-container">
+            <div class="cta-content reveal">
+                <div class="cta-icon">
+                    <i class="fas fa-star-and-crescent"></i>
+                </div>
+                <h2>HUŞU İçinde Olalım</h2>
+                <p>
+                    Peygamberimizin güzel ahlakını öğrenmek, onun izinden gitmek ve 
+                    huzur dolu bir hayat sürmek için bu yolculuğa devam edelim.
+                </p>
+                <div class="cta-dua">
+                    <p class="arabic">اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ</p>
+                    <p class="turkce">Allahumme salli ala Muhammedin ve ala ali Muhammed</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <i class="fas fa-moon"></i>
+                        <span>HUŞU</span>
+                    </div>
+                    <p>
+                        Peygamberimizin güzel ahlakını öğrenmek, anlamak ve yaşamak için 
+                        hazırlanmış huzur dolu bir platform.
+                    </p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Hızlı Bağlantılar</h4>
+                    <ul>
+                        <li><a href="#anasayfa">Anasayfa</a></li>
+                        <li><a href="#ahlak">Güzel Ahlak</a></li>
+                        <li><a href="#huylar">Huyları</a></li>
+                        <li><a href="#sozler">Sözleri</a></li>
+                        <li><a href="#hikayeler">Hikayeler</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>İçerikler</h4>
+                    <ul>
+                        <li><a href="#">Merhamet</a></li>
+                        <li><a href="#">Adalet</a></li>
+                        <li><a href="#">Sabır</a></li>
+                        <li><a href="#">Tevazu</a></li>
+                        <li><a href="#">Cömertlik</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-newsletter">
+                    <h4>Bültenimize Katılın</h4>
+                    <p>Yeni içeriklerden haberdar olun</p>
+                    <form class="newsletter-form" id="newsletterForm">
+                        <input type="email" placeholder="E-posta adresiniz" required>
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 HUŞU. Tüm hakları saklıdır.</p>
+                <p class="footer-prayer">
+                    <i class="fas fa-heart"></i>
+                    Allah'ın selamı, rahmeti ve bereketi üzerinize olsun
+                </p>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Yukarı Çık Butonu -->
+    <button class="scroll-top" id="scrollTop" aria-label="Yukarı çık">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+    
+    <script src="script.js"></script>
+</body>
+</html>
